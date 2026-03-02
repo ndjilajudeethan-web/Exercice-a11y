@@ -60,7 +60,7 @@ __Tutoriel sur les formulaires du w3c__
 
 Réponse : 
 
-----
+Oui parceque les h2 suivent après l'h1 et respectent la hiérarchie
 ----
 ----
 
@@ -70,7 +70,8 @@ __L’affaire Savtchenko__
   
 Réponse : 
 
-----
+non, parceque les suivant le h1, le prochain titre devrait étre un h2 et non un autre h1
+
 ----
 ----
 
@@ -81,7 +82,7 @@ Réponse :
 - Ajouter un calque de blanc à 50% de transparence
 - Dans un 3e calque, par-dessus, identifiez les titres et leurs niveaux (h1-h6) de manière voyante (couleur rouge et font-size suffisant)
 - Sauvegarder au format .png dans le même dossier.
-- [Relier ce fichier-réponse ici]()
+- [Relier ce fichier-réponse ici](<a>images/2-table-des-matieres_h1-h6/2-2/concevoir-un-design-sans-la-couleur.pdf</a>)
 
 ### 3. Baliser un tableau de données pour qu’il soit accessible
 
